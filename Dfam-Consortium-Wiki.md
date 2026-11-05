@@ -49,7 +49,6 @@ dfam-curator is a toolkit for viewing, validating, editing and repairing TE seed
 
 ### Alignment and search
 - **[RMBlast](https://github.com/Dfam-consortium/RMBlast)** is the home of our variation on the NCBI blastn aligner.
-- **[RmAlign](https://github.com/Dfam-consortium/RmAlign)** is a family-wise TE alignment framework built on Nextflow and is still in development.
 
 ### Libraries and formats
 - **[dfam-lib](https://github.com/Dfam-consortium/dfam-lib)** is a Rust library of alignment, consensus-calling and file-format routines shared by the curation tools.
