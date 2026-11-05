@@ -42,7 +42,7 @@ dfam-curator is a toolkit for viewing, validating, editing and repairing TE seed
 
 ## Supporting projects
 
-### Repeat discovery components
+### Repeat discovery tools
 - **[RepeatScout](https://github.com/Dfam-consortium/RepeatScout)** is a de novo repeat family finder that works from high-frequency k-mers. RepeatModeler uses it.
 - **[RECON](https://github.com/Dfam-consortium/RECON)** clusters genome self-alignments into repeat families. This is an extended version used by RepeatModeler.
 - **[RepeatAfterMe](https://github.com/Dfam-consortium/RepeatAfterMe)** extends partial repeat MSAs toward the full-length element.
