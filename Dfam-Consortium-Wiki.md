@@ -54,6 +54,7 @@ dfam-curator is a toolkit for viewing, validating, editing and repairing TE seed
 ### Libraries and formats
 - **[dfam-lib](https://github.com/Dfam-consortium/dfam-lib)** is a Rust library of alignment, consensus-calling and file-format routines shared by the curation tools.
 - **[Smitten](https://github.com/Dfam-consortium/Smitten)** defines the sequence identifier format (for example `assembly:sequence:start-end_strand`) and provides parsers for it.
+- **[comsa-rs](https://github.com/Dfam-consortium/comsa-rs)** A Rust port of the CoMSA compression format for Stockholm files.
 
 ### Pipelines
 - **[RepeatMasker_Nextflow](https://github.com/Dfam-consortium/RepeatMasker_Nextflow)** is a Nextflow workflow for running RepeatMasker across a compute cluster.
@@ -66,8 +67,11 @@ dfam-curator is a toolkit for viewing, validating, editing and repairing TE seed
 - **[AlignmentSummaryViewer](https://github.com/Dfam-consortium/AlignmentSummaryViewer)**, **[HMM_Logos](https://github.com/Dfam-consortium/HMM_Logos)** and **[Karyotype](https://github.com/Dfam-consortium/Karyotype)** are visualization components for alignments, HMM logos and karyotype plots.
 - **[Dfam-js](https://github.com/Dfam-consortium/Dfam-js)** is a legacy JavaScript library for Dfam data.
 
-### Research code
+### Benchmarking Tools ###
 - **[TEForwardEvolve](https://github.com/Dfam-consortium/TEForwardEvolve)** is a forward-evolution TE sequence simulator, used to benchmark multiple sequence alignment tools.
+- **[rusted-garlic](https://github.com/Dfam-consortium/rusted-garlic)** A rust implementation of GARLIC. It builds a model from a real genome and generates synthetic sequence that matches its GC isochores, k-mer composition, and optionally TE and simple-repeat content.
+
+### Research code
 - **[tss_prefilter](https://github.com/Dfam-consortium/tss_prefilter)** is a tensor slide sketch prefilter for speeding up sequence alignment.
 
 ### Biolerplate
