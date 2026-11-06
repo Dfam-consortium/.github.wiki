@@ -8,7 +8,7 @@ Transposable elements (TEs), also called interspersed repeats, make up a large s
 
 ## 🚀 Getting started
 
-Most people come here for one of three tasks:
+Most people come here for one of four tasks:
 
 | I want to… | Use |
 |---|---|
