@@ -55,6 +55,7 @@ dfam-curator is a toolkit for viewing, validating, editing and repairing TE seed
 - **[Smitten](https://github.com/Dfam-consortium/Smitten)** defines the sequence identifier format (for example `assembly:sequence:start-end_strand`) and provides parsers for it.
 - **[comsa-rs](https://github.com/Dfam-consortium/comsa-rs)** A Rust port of the CoMSA compression format for Stockholm files.
 - **[bpaf-format](https://github.com/Dfam-consortium/bpaf-format)** A generic binary pairwise alignment format.
+- **[hmmpack](https://github.com/Dfam-consortium/hmmpack)** A prototype compressor/decompressor for HMMER pHMM files.
 
 ### ⚙️ Pipelines
 - **[RepeatMasker_Nextflow](https://github.com/Dfam-consortium/RepeatMasker_Nextflow)** is a Nextflow workflow for running RepeatMasker across a compute cluster.
